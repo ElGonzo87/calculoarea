@@ -1,0 +1,32 @@
+---------------------------------------------------
+Problemática:
+"El usuario quiere saber cuál es el área de un círculo teniendo el radio"
+---------------------------------------------------
+
+*Area = pi * r2
+
+---------------------------------------------------
+Algoritmo:
+
+1. Solicitar al usuario que ingrese el radio que conoce
+2. Procesar cálculo de área (pi x r2)
+3. Mostrar al usuario el área del círculo
+---------------------------------------------------
+
+---------------------------------------------------
+Pseudocódigo:
+
+Inicio del programa
+    // Paso 1: Solicitar entrada al usuario
+    Mostrar mensaje: "Por favor, ingrese radio"
+    Definir variable radio_ingresado con la lectura de la entrada con tipo float
+
+    // Paso 2: Procesar cálculo de radio
+    Definir la variable área_calculada y asignarle el resultado de cálculo de radio
+    
+    // Paso 3: Mostrar al usuario el resultado
+    Mostrar mensaje: "El área del círculo es de ", 
+---------------------------------------------------
+
+
+
